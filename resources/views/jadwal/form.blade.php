@@ -18,7 +18,7 @@
     </div>
   @endforeach
   </div>
-  @if($jadwal->exists)<img src="{{ asset('storage/'.$jadwal->gambar) }}" width="200" class="rounded mt-3" alt="Gambar saat ini">@endif
+  @if($jadwal->exists)<img src="{{ url('gambar/'.$jadwal->gambar) }}" width="200" class="rounded mt-3" alt="Gambar saat ini">@endif
   <div class="mt-4"><button class="btn btn-rel">Simpan</button> <a href="{{ route('jadwal.index') }}" class="btn btn-link">Batal</a></div>
 </form>
 @endsection

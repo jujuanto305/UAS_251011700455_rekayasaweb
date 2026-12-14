@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('isi')
 <div class="card border-0 shadow-sm mx-auto overflow-hidden" style="max-width:640px">
-  <img src="{{ asset('storage/'.$jadwal->gambar) }}" alt="{{ $jadwal->nama_kereta }}" class="w-100">
+  <img src="{{ url('gambar/'.$jadwal->gambar) }}" alt="{{ $jadwal->nama_kereta }}" class="w-100">
   <dl class="card-body row mb-0">
   @foreach(['ID Jadwal'=>$jadwal->id_jadwal, 'Nama Kereta'=>$jadwal->nama_kereta, 'Stasiun Awal'=>$jadwal->stasiun_awal,
     'Stasiun Tujuan'=>$jadwal->stasiun_tujuan, 'Keberangkatan'=>$jadwal->waktu_keberangkatan->format('d/m/Y H:i'),

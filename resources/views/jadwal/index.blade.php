@@ -12,7 +12,7 @@
 @foreach($jadwal as $j)
 <tr>
   <td>{{ $j->id_jadwal }}</td>
-  <td><img src="{{ asset('storage/'.$j->gambar) }}" width="80" alt="Kereta {{ $j->nama_kereta }}"></td>
+  <td><img src="{{ url('gambar/'.$j->gambar) }}" width="80" alt="Kereta {{ $j->nama_kereta }}"></td>
   <td>{{ $j->nama_kereta }}</td><td>{{ $j->stasiun_awal }}</td><td>{{ $j->stasiun_tujuan }}</td>
   <td data-order="{{ $j->waktu_keberangkatan->timestamp }}">{{ $j->waktu_keberangkatan->format('d/m/Y H:i') }}</td>
   <td data-order="{{ $j->waktu_kedatangan->timestamp }}">{{ $j->waktu_kedatangan->format('d/m/Y H:i') }}</td>

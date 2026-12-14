@@ -13,7 +13,7 @@
 <div class="row g-4">
 @forelse($jadwal as $j)
   <div class="col-md-6 col-lg-4"><article class="card h-100 border-0 shadow-sm overflow-hidden">
-    <img class="foto" src="{{ asset('storage/'.$j->gambar) }}" alt="Kereta {{ $j->nama_kereta }}">
+    <img class="foto" src="{{ url('gambar/'.$j->gambar) }}" alt="Kereta {{ $j->nama_kereta }}">
     <div class="card-body">
       <h2 class="h5 fw-bold">{{ $j->nama_kereta }}</h2>
       <div class="d-flex align-items-center">
